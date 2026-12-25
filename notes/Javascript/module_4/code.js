@@ -39,54 +39,69 @@
 
 // callback function 
 
-// function greets(name1,callback){
-//         console.log("hello "+name1);
-// }
 
-// function saybye(){
-//     console.log("goodbye!");
+/*
+function greets(name1,callback){
+        console.log("hello "+name1);
+}
 
-// }
+function saybye(){
+    console.log("goodbye!");
 
-// greets("ganesh",saybye);
+}
+
+greets("ganesh",saybye);
+
+
+*/
+
 
 
 //higher order function 
-// function calculate(a,b,operation){
-//     return operation(a,b);
+/*
+function calculate(a,b,operation){
+    return operation(a,b);
 
-// }
-// const add1=(a,b)=> a+b;
-// const mul=(a,b)=>a*b;
+}
+const add1=(a,b)=> a+b;
+const mul=(a,b)=>a*b;
 
-// console.log(add1(78,55));
-// console.log(mul(78,55));
+console.log(add1(78,55));
+console.log(mul(78,55));
 
-//variable scope 
-// global scope
+variable scope 
+global scope
 
-// const name1="ganesh"
-// function greet(){
-//     console.log(name1);
-// }
-// greet();
+const name1="ganesh"
+function greet(){
+    console.log(name1);
+}
+greet();
+*/
+
+
+
 
 //function scope
 
-// function test (){
-//     const message="hello";
-//     console.log(message);
-// }
 
-// test();
+/*
+function test (){
+    const message="hello";
+    console.log(message);
+}
 
-// console.log(message);
+test();
 
-// blockscope
-// if(true){
-//     let age=21;
-//     const city="mumbai";
-// }
+console.log(message);
+
+blockscope
+if(true){
+    let age=21;
+    const city="mumbai";
+}
+*/
+
 
 
 // 
