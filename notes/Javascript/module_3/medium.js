@@ -14,3 +14,21 @@ for (let i = start; i <= end; i++) {
         console.log(i);
     }
 }
+
+let arr = [10, 25, 8, 45, 32];
+
+let largest = -Infinity;
+let second = -Infinity;
+
+for (let i = 0; i < arr.length; i++) {
+
+    if (arr[i] > largest) {
+        second = largest;
+        largest = arr[i];
+    }
+    else if (arr[i] > second && arr[i] !== largest) {
+        second = arr[i];
+    }
+}
+
+console.log("Second Largest:", second);
