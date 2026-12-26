@@ -221,17 +221,8 @@ function greet2(){
 greet("ganesh",greet2);
 */
 
-function addition(a, b, callback) {
-    sum=a+b;
-    callback(sum);
 
-     
-}
 
-function result(sum) {
-    console.log(sum);
-}
 
-addition(10, 20, result);
 
 
