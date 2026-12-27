@@ -205,3 +205,52 @@ console.log(result9);
 console.log(fruits.sort());
 
 */
+
+
+// practice question 
+
+/*
+
+let fruits=["apple","mango","banana","grapes","orange"];
+
+fruits.push("gauva");
+fruits.pop();
+
+console.log(fruits);
+
+let num=[1,2,3,4,5,6,7,8,9,10];
+
+let result=num.filter((i)=>{
+        return i%2===0;
+
+
+}
+);
+
+console.log(result);
+
+
+let num1=[100,250,500,1000];
+let result1=num1.map((i)=>{
+    return i*2;
+});
+
+console.log(result1);
+
+let num2=[45,12,90,32,7];
+let result2_1=num2.sort((a,b)=>a-b);
+console.log(result2_1);
+let result2_2=num2.sort((a,b)=>b-a);
+console.log(result2_2);
+
+
+let num3=[5,12,18,3,25,8]
+let result3=num3.filter((i)=>{
+        return i>10;
+}
+)
+.map((i)=> i*2);
+
+console.log(result3);
+
+*/
