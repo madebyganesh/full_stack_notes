@@ -67,11 +67,10 @@ console.log(num);
 
 */
 
-// looping through array
 
 /*
+// looping through array
 
-*/
 
 // for loop
 
@@ -115,12 +114,14 @@ while (j < fruits.length) {
     j++;
 }
 
+*/
+
+
+
+
+
 
 /*
-
-
-
-*/
 
 // filter 
 
@@ -203,3 +204,4 @@ console.log(result9);
 
 console.log(fruits.sort());
 
+*/
