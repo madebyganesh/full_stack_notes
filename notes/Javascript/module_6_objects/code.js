@@ -84,7 +84,7 @@ for (let i = 0; i < students.length; i++) {
 let user1 = { name: "Yash", age: 22 };
 let copiedUser = { ...user1 };
 let changedUser = { ...user1, age: 23 };
-let details = { name: "Yash" };
+let details = { name: "ganesh" };
 let course = { skill: "JavaScript" };
 let combined = { ...details, ...course };
 
@@ -128,6 +128,73 @@ user2.area(10,20);
 
 
 let student_3 = { name: "kush", age: 22 };
+for (let i in student_3){
+        console.log(i,student_3[i]);
+
+}
+
 console.log(Object.keys(student_3));
-console.log(Object.values(student_3));
-console.log(Object.entries(student_3));
+
+
+let products=[
+        {name:"laptop",price:50000},
+        {name:"phone",price:40000},
+        {name:"earphone",price:1000},
+        {name:"bluetooth_spearker",price:5000},
+        {name:"printer",price:20000}
+];
+
+console.log(products[0].price);
+
+
+
+
+let students1 = [
+ { name: "Amit", marks: 75 },
+ { name: "pooja", marks: 92 },
+ { name: "Rahul", marks: 35 },
+ { name: "kuruja", marks: 68 }
+];
+for (let i = 0; i < students1.length; i++) {
+ if (students1[i].marks >= 40) {
+ console.log(students1[i].name + " passed");
+ } else {
+ console.log(students1[i].name + " failed");
+ }
+}
+
+
+
+function getDiscountedPrice(product1) {
+    return product1.price - (product1.price * product1.discount / 100);
+}
+
+
+const product1 = {
+    name: "Laptop",
+    price: 50000,
+    discount: 10
+};
+
+console.log(getDiscountedPrice(product1)); 
+
+
+const products1 = [
+    { name: "Laptop", price: 50000 },
+    { name: "Mobile", price: 20000 },
+    { name: "Tablet", price: 30000 },
+    { name: "TV", price: 60000 }
+];
+
+let mostExpensive = products[0];
+
+for (let i = 1; i < products1.length; i++) {
+    if (products1[i].price > mostExpensive.price) {
+        mostExpensive = products1[i];
+    } else {
+        mostExpensive = mostExpensive;
+    }
+}
+
+console.log("Most Expensive Product:", mostExpensive.name);
+console.log("Price:", mostExpensive.price);
