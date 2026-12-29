@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">    <title>Generate certificates</title>
+</head>
+<body>
+    <h1>Student Generate Certificacte</h1>
+    <section id="ip">
+        <input type="text" id="name" placeholder="enter your full name ">
+        <input type="number" id="eng" placeholder="marks in english ">
+        <input type="number" id="math" placeholder="marks in maths">
+        <input type="number" id="phy" placeholder="marks in physics">
+
+    </section>
+    <section id="generate">
+        <button onclick="generatecertificate()">Generate</button>
+    </section>
+
+
+    <section id="output">
+            <h2>Certification</h2>
+            <p>Name <span id="gName"></span></p>
+            <p>English <span id="gEnglish"></span></p>
+            <p>physics <span id="gPhysics"></span></p>            
+            <p>Maths <span id="gMaths"></span></p>
+            <p>Total <span id="gTotal"></span></p>
+            <p>Percentage <span id="gPercentage"></span>%</p>            
+            <p>grade <span id="gGrade"></span></p>
+
+    </section>
+
+
+<script src="script.js"></script></body>
+</html>

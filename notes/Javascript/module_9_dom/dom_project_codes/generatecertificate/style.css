@@ -1,0 +1,118 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    padding: 40px 15px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+#ip {
+    background: white;
+    max-width: 450px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+#ip input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#ip input:focus {
+    border-color: #243b55;
+    box-shadow: 0 0 5px rgba(36,59,85,0.3);
+}
+
+#generate {
+    text-align: center;
+    margin: 20px;
+}
+
+#generate button {
+    background: #f1c40f;
+    color: #222;
+    border: none;
+    padding: 13px 40px;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#generate button:hover {
+    background: #d4ac0d;
+    transform: scale(1.05);
+}
+
+#output {
+    display: none;
+    background: #fffdf5;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 40px;
+    border: 8px double #c9a227;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+#output h2 {
+    text-align: center;
+    color: #b8860b;
+    font-size: 32px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+#output p {
+    font-size: 17px;
+    color: #333;
+    padding: 12px;
+    border-bottom: 1px solid #e5d9b5;
+}
+
+#output span {
+    font-weight: bold;
+    color: #142b45;
+    margin-left: 10px;
+}
+
+@media (max-width: 500px) {
+    h1 {
+        font-size: 23px;
+    }
+
+    #ip {
+        padding: 20px;
+    }
+
+    #output {
+        padding: 20px;
+    }
+
+    #output h2 {
+        font-size: 23px;
+    }
+}
