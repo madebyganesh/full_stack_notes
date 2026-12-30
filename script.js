@@ -1,62 +1,82 @@
-// 
-let age=245;
-if (age>18 && age<100) {
-    console.log("eligible to vote ");
+
+
+/*
+let num1=10;
+let num2=99;
+
+
+for(let i=num1;i<=num2;i++){
+    let isprime=true;
+    if(i<=1){
+        isprime=false;
+
+    }
+    else{
+        for(let j=2;j*j<=i;j++){
+            if(i%j===0){
+                isprime=false;
+            }
+        }
+    }
+    if(isprime){
+        console.log(i);
+    }
+
+    }
+
+let num=[100,12,552,65,77];
+
+let new_arr=num.sort((a,b)=>a-b);
+console.log(new_arr[new_arr.length-2]);
+
+let num=121512414;
+let count=0;
+let digit=0;
+
+console.log(countrepeatnumber(1))
+function countrepeatnumber(n){
+   while(num>0){
+        digit=num%10;
+        num=parseInt(num/10);
+        if(digit===n){
+            count++;
+        }
+       
+} 
+        return count;
 }
-else if (age<18 && age>0){
-    console.log("not eligible to vote ")
-}
 
-else {
-    console.log("please enter the valid detail ")
-}
-
-// traffic light 
-
-
-// student marksheet based on marks and grade 
-// switch case calculator 
-
-// switch case traffic light 
-// trenary traffic light
-
-let light="pink"
-ans=(light==="green")?console.log("go"):(light==="yellow")?console.log("wait"):(light==="red")?console.log("stop"):console.log("invalid detail ")
-
-// ternary pass fail and grades
-
-let grade=35;
-result=(grade>=35)?"pass":"fail";
-console.log(result);
-
-
-
-let day=4;
- 
-switch(day){
-    case 1:
-        console.log("monday");
-        break
-    case 2:
-        console.log("tuesday");
-        break
-    case 3:
-            console.log("wednesday");
-            break
-    case 4:
-        console.log("thursday");
-        break
-    case 5:
-        console.log("friday");
-        break
-    case 6:
-        console.log("saturday");
-        break
-    case 7 :
-        console.log("sunday");
-        break
-    default:
-        console.log("please enter the number between 1 to 7 ");
+let num=1634;
+let copy=num;
+let digit=0;
+let check=0;
+let count=0;
+while(num>0){
+    digit=num%10;
+    num=parseInt(num/10);
+    count++;
+    check += Math.pow(digit,4);
 
 }
-    
+if(copy===check){
+    console.log('number is armstrong')
+}
+else{
+    console.log("number is  not armstrong");
+}
+
+function greets(name1,callback){
+        console.log("hello "+name1);
+        callback();
+}
+
+function saybye(){
+    console.log("goodbye!");
+
+}
+
+greets("ganesh",saybye);
+
+
+*/
+

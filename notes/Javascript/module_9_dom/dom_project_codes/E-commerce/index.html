@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>UDBHAV</title>
+</head>
+
+<body>
+
+    <h1>Welcome to UDBHAV E-commerce Store</h1>
+
+    <div class="products">
+
+        <!-- Product 1 -->
+        <div class="cards">
+            <div class="img">
+                <img src="images/images1.jpg" alt="Wireless Headphone">
+            </div>
+
+            <h3>Wireless Headphone</h3>
+            <h3>Price ₹2499</h3>
+
+            <button class="add"
+            onclick="addToCart('Wireless Headphone',2499)">
+            Add to Cart
+            </button>
+
+            <button class="buy"
+            onclick="buyNow('Wireless Headphone')">
+            Buy
+            </button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="cards">
+            <div class="img">
+                <img src="images/images2.jpg" alt="Smartwatch">
+            </div>
+
+            <h3>Smartwatch</h3>
+            <h3>Price ₹1499</h3>
+
+            <button class="add"
+            onclick="addToCart('Smartwatch',1499)">
+            Add to Cart
+            </button>
+
+            <button class="buy"
+            onclick="buyNow('Smartwatch')">
+            Buy
+            </button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="cards">
+            <div class="img">
+                <img src="images/images3.jpg" alt="Mini Projector">
+            </div>
+
+            <h3>Mini Projector</h3>
+            <h3>Price ₹4499</h3>
+
+            <button class="add"
+            onclick="addToCart('Mini Projector',4499)">
+            Add to Cart
+            </button>
+
+            <button class="buy"
+            onclick="buyNow('Mini Projector')">
+            Buy
+            </button>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="cards">
+            <div class="img">
+                <img src="images/images4.jpg" alt="Bluetooth Speaker">
+            </div>
+
+            <h3>Bluetooth Speaker</h3>
+            <h3>Price ₹3499</h3>
+
+            <button class="add"
+            onclick="addToCart('Bluetooth Speaker',3499)">
+            Add to Cart
+            </button>
+
+            <button class="buy"
+            onclick="buyNow('Bluetooth Speaker')">
+            Buy
+            </button>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="cards">
+            <div class="img">
+                <img src="images/images5.jpg" alt="Smart CCTV Camera">
+            </div>
+
+            <h3>Smart CCTV Camera</h3>
+            <h3>Price ₹5599</h3>
+
+            <button class="add"
+            onclick="addToCart('Smart CCTV Camera',5599)">
+            Add to Cart
+            </button>
+
+            <button class="buy"
+            onclick="buyNow('Smart CCTV Camera')">
+            Buy
+            </button>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="cards">
+            <div class="img">
+                <img src="images/images6.jpg" alt="Gaming Keyboard">
+            </div>
+
+            <h3>Gaming Keyboard</h3>
+            <h3>Price ₹1599</h3>
+
+            <button class="add"
+            onclick="addToCart('Gaming Keyboard',1599)">
+            Add to Cart
+            </button>
+
+            <button class="buy"
+            onclick="buyNow('Gaming Keyboard')">
+            Buy
+            </button>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="cards">
+            <div class="img">
+                <img src="images/images7.jpg" alt="Gaming Chair">
+            </div>
+
+            <h3>Gaming Chair</h3>
+            <h3>Price ₹499</h3>
+
+            <button class="add"
+            onclick="addToCart('Gaming Chair',499)">
+            Add to Cart
+            </button>
+
+            <button class="buy"
+            onclick="buyNow('Gaming Chair')">
+            Buy
+            </button>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="cards">
+            <div class="img">
+                <img src="images/images8.jpg" alt="Deepcooler AK400">
+            </div>
+
+            <h3>Deepcooler AK400 Black</h3>
+            <h3>Price ₹2350</h3>
+
+            <button class="add"
+            onclick="addToCart('Deepcooler AK400 Black',2350)">
+            Add to Cart
+            </button>
+
+            <button class="buy"
+            onclick="buyNow('Deepcooler AK400 Black')">
+            Buy
+            </button>
+        </div>
+
+        <!-- Product 9 -->
+        <div class="cards">
+            <div class="img">
+                <img src="images/images9.jpg" alt="Gunnar Moba by Razer">
+            </div>
+
+            <h3>Gunnar Moba by Razer</h3>
+            <h3>Price ₹8946</h3>
+
+            <button class="add"
+            onclick="addToCart('Gunnar Moba by Razer',8946)">
+            Add to Cart
+            </button>
+
+            <button class="buy"
+            onclick="buyNow('Gunnar Moba by Razer')">
+            Buy
+            </button>
+        </div>
+
+    </div>
+
+    <!-- Cart Section -->
+    <h2>My Shopping Cart</h2>
+
+    <div id="cart"></div>
+
+    <!-- Place Order -->
+    <button id="order" onclick="placeOrder()">
+        Place Order
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
