@@ -7,3 +7,15 @@ function rollDice(){
 
 
 }
+
+function toggleTheme() {
+    document.body.classList.toggle("light");
+
+    const btn = document.getElementById("themeBtn");
+
+    if (document.body.classList.contains("light")) {
+        btn.innerText = "🌙 Dark Mode";
+    } else {
+        btn.innerText = "☀️ Light Mode";
+    }
+}

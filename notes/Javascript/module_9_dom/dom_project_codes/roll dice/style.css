@@ -69,3 +69,24 @@ button:active {
 
     box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
 }
+
+body {
+    background: #141e30;
+    color: white;
+    transition: 0.3s;
+}
+
+body.light {
+    background: #f1f5f9;
+    color: #141e30;
+}
+
+body.light h1 {
+    color: #2563eb;
+}
+
+body.light #result {
+    color: #2563eb;
+}
+
+
