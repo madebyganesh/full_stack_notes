@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz App</title>
+</head>
+<body>
+
+    <div id="container">
+
+        <!-- Welcome Section -->
+
+        <div id="welcome">
+            <h1>Welcome to Quiz Competition</h1>
+            <button id="start">Start Quiz</button>
+        </div>
+
+
+        <!-- Quiz Section -->
+
+        <div id="quiz" style="display: none;">
+
+            <h2 id="question">Question will appear here</h2>
+
+            <div id="options"></div>
+
+            <p id="result"></p>
+
+            <button id="nextBtn" onclick="nextQuestion()" disabled>
+                Next Question
+            </button>
+
+            <p id="score"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
