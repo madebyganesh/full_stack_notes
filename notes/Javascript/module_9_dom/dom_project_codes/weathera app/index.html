@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Weather Dashboard</title>
+</head>
+<body>
+
+    <main id="container">
+
+        <header id="heading">
+            <h1>🌤️ Weather Dashboard</h1>
+            <p>Check weather anywhere in the world</p>
+        </header>
+
+        <section id="searchSection">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+            >
+
+            <button id="search">Search</button>
+            <button id="useMyLocation">📍 My Location</button>
+            <button id="clearHistory">Clear History</button>
+        </section>
+
+        <p id="message"></p>
+
+        <section id="weatherResult"></section>
+
+        <section id="recentSearch">
+            <h3>🕒 Recent Searches</h3>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
